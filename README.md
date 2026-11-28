@@ -48,14 +48,14 @@ A complete, production-quality, responsive single-page Ludo board game built wit
 
 ---
 
-## ✨ Features & Highlights
+## Features & Highlights
 
-### 🎮 Player Modes (2 to 6 Players)
+### Player Modes (2 to 6 Players)
 - **2–4 Players (Classic Mode):** Traditional 15×15 Ludo grid with 52 track cells, 4 colored home bases (Red, Green, Yellow, Blue), safe squares, colored home lanes, and center finish.
 - **5–6 Players (Extended Mode):** Symmetrical 6-sector hexagonal board with 66 track cells, 6 home bases (Red, Blue, Green, Yellow, Purple, Orange), 6 dedicated entry paths, home lanes, and central finish.
-- **Player Customization:** Configure custom player names, select from 12 avatars (🦁, 🐺, 🐲, 🦅, 🦄, 🐯, etc.), and view dynamic player cards.
+- **Player Customization:** Configure custom player names, select from 12 avatars and view dynamic player cards.
 
-### ♟️ Realistic 3D Ludo Pawns
+### Realistic 3D Ludo Pawns
 - **Physical Board-Game Pawn Silhouette:** Beautifully shaped pawns featuring a spherical head with specular gloss reflection, narrow collar neck, flared bell body, stepped circular pedestal base, and realistic soft contact drop shadow.
 - **6 Vibrant Color Variants:** Custom gradients for Red, Blue, Green, Yellow, Purple, and Orange pawns.
 - **Dynamic Interactive States:**
@@ -64,7 +64,7 @@ A complete, production-quality, responsive single-page Ludo board game built wit
   - *Finished:* Radiant golden finish glow with celebration effects.
   - *Stacking Badge:* High-contrast count badge when multiple pawns share a safe square.
 
-### ⚡ Intelligent Automatic Move Selection
+### Intelligent Automatic Move Selection
 - **Single Legal Move Automation:** If exactly one pawn can legally move after a roll, the game engine automatically moves it without requiring unnecessary clicks or confirmation prompts.
 - **Base Pawn Management on Rolling 6:**
   - If no pawns are on the board, rolling a 6 automatically brings the next available base pawn onto the track without asking the user to choose among 4 visually identical pieces.
@@ -82,24 +82,24 @@ A complete, production-quality, responsive single-page Ludo board game built wit
   - Automatic turn pass when rolling with no legal moves available.
 - **Winning Celebrations:** Triumphant victory modal with multi-angle confetti animations (`canvas-confetti`) and rematch options.
 
-### 📊 Scoreboard, Manual Adjustments & Undo
+### Scoreboard, Manual Adjustments & Undo
 - **Scoreboard:** Real-time piece tracker (In Base, On Board, Finished $X/4$).
 - **Manual Score Adjustments:** Immediate `+1`, `-1`, and `Reset` controls per player (never negative).
 - **Global Score Reset:** Reset all players' scores with confirmation protection.
 - **Full Snapshot Undo:** Instant undo restores board state, pieces, turn, dice, and event log without losing consistency.
 
-### 🔊 High-Fidelity Synthesized Audio (Web Audio API)
+### High-Fidelity Synthesized Audio (Web Audio API)
 - Zero external audio assets! Runs 100% offline.
 - Synthesizes realistic 3D dice rattles, piece hop pops, capture booms, safe square chimes, finish arpeggios, and victory fanfare.
 - Persistent sound toggle (persisted in `localStorage`).
 
-### 🛠️ Developer & QA Tools
+### Developer & QA Tools
 - **3D Animated Dice:** Realistic 3D cube with rolling animations.
 - **Dev Dice Simulator:** Built-in override panel to force specific dice values (1–6) for rapid test inspection.
 
 ---
 
-## 🏗️ Architecture & Project Structure
+## Architecture & Project Structure
 
 The project strictly separates the pure game engine and mathematical board definitions from the React UI components:
 
@@ -178,7 +178,7 @@ Mini Project - Ludo/
 
 ---
 
-## 🚀 Getting Started
+## Getting Started
 
 ### Prerequisites
 - **Node.js**: v18.0.0 or higher (Tested on Node v24.21.0)
@@ -225,7 +225,7 @@ npm run preview
 
 ---
 
-## 🧪 Automated Test Results
+## Automated Test Results
 
 The project includes 47 comprehensive Vitest unit and integration tests covering all engine logic, pawn components, and UX scenarios:
 
@@ -256,7 +256,7 @@ The project includes 47 comprehensive Vitest unit and integration tests covering
 
 ---
 
-## 📱 Responsive Design
+## Responsive Design
 
 - **Desktop (≥ 1100px):** Balanced 3-column layout (Scoreboard on left, Board centered, Dice & Log on right).
 - **Tablet (768px – 1100px):** 2-column adaptive layout with scoreboard grid.
