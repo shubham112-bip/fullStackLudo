@@ -101,9 +101,6 @@ export function App() {
                 player={player}
                 isActive={idx === state.currentPlayerIndex && state.gameStatus !== 'GAME_OVER'}
                 pieces={state.pieces[player.id]}
-                score={state.scores[player.id] || 0}
-                onAdjustScore={adjustScore}
-                onResetScore={resetPlayerScore}
               />
             ))}
           </div>
