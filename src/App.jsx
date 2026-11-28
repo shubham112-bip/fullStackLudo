@@ -100,7 +100,6 @@ export function App() {
                 key={player.id}
                 player={player}
                 isActive={idx === state.currentPlayerIndex && state.gameStatus !== 'GAME_OVER'}
-                pieces={state.pieces[player.id]}
               />
             ))}
           </div>

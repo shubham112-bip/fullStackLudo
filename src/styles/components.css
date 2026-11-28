@@ -209,14 +209,13 @@
   background: #FFFFFF;
   border-radius: var(--radius-xs);
   border: 1.5px solid var(--border-color);
-  padding: 5px 8px;
+  padding: 6px 10px;
   box-shadow: var(--shadow-sm);
   transition: all 0.18s ease;
   position: relative;
   overflow: hidden;
   display: flex;
-  flex-direction: column;
-  justify-content: space-between;
+  align-items: center;
   min-width: 0;
 }
 
@@ -245,7 +244,8 @@
   align-items: center;
   justify-content: space-between;
   gap: 6px;
-  margin-bottom: 3px;
+  margin-bottom: 0;
+  width: 100%;
   min-width: 0;
 }
 
@@ -309,23 +309,6 @@
   flex-shrink: 0;
 }
 
-.compact-card-footer {
-  display: flex;
-  align-items: center;
-  width: 100%;
-  min-width: 0;
-}
-
-.piece-stat-grid {
-  display: flex;
-  align-items: center;
-  justify-content: space-around;
-  width: 100%;
-  background: #F8FAFC;
-  padding: 3px 6px;
-  border-radius: var(--radius-xs);
-  border: 1px solid #F1F5F9;
-}
 
 /* =========================================================================
    Controls Center Bar & Compact Dice

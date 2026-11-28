@@ -56,14 +56,14 @@ describe('App Full Integration Tests', () => {
     expect(screen.getByText('Scoreboard (4P)')).toBeInTheDocument();
   });
 
-  it('displays player card piece statistics and confirms manual score buttons are removed', () => {
+  it('confirms manual score controls and piece statistics footer are removed from player cards', () => {
     render(<App />);
 
     expect(screen.queryByLabelText('Add 1 point')).not.toBeInTheDocument();
     expect(screen.queryByLabelText('Subtract 1 point')).not.toBeInTheDocument();
-    expect(screen.getAllByText('Base').length).toBe(4);
-    expect(screen.getAllByText('Board').length).toBe(4);
-    expect(screen.getAllByText('Home').length).toBe(4);
+    expect(screen.queryByText('Base')).not.toBeInTheDocument();
+    expect(screen.queryByText('Board')).not.toBeInTheDocument();
+    expect(screen.queryByText('Home')).not.toBeInTheDocument();
   });
 
   it('opens and closes the Rules modal', () => {
