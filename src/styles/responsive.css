@@ -1,0 +1,174 @@
+/* =========================================================================
+   Single-Screen Layout & Responsive Breakpoints
+   ========================================================================= */
+
+.ludo-app-root {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  background-color: var(--bg-main);
+  background-image: var(--bg-gradient);
+  background-attachment: fixed;
+  color: var(--text-main);
+  overflow-x: hidden;
+  width: 100%;
+}
+
+/* =========================================================================
+   Desktop & Laptop Heights (>= 600px height, >= 768px width)
+   Fits primary game strictly within viewport without scrolling
+   ========================================================================= */
+@media (min-height: 600px) and (min-width: 768px) {
+  .ludo-app-root {
+    height: 100vh;
+    max-height: 100vh;
+    overflow: hidden;
+  }
+
+  .game-screen-wrapper {
+    flex: 1;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 4px 16px 8px;
+    gap: 4px;
+    box-sizing: border-box;
+    max-width: 1200px;
+    margin: 0 auto;
+    width: 100%;
+  }
+
+  .board-center-column {
+    flex: 1 1 auto;
+    min-height: 0;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    width: 100%;
+  }
+}
+
+/* =========================================================================
+   Small Screens / Ultra-short (<600px height OR <768px width)
+   Natural graceful scrolling without clipping any controls
+   ========================================================================= */
+@media (max-height: 599px), (max-width: 767px) {
+  .ludo-app-root {
+    height: auto;
+    min-height: 100vh;
+    overflow-y: auto;
+  }
+
+  .game-screen-wrapper {
+    display: flex;
+    flex-direction: column;
+    padding: 8px 12px 24px;
+    gap: 10px;
+    width: 100%;
+    box-sizing: border-box;
+  }
+
+  .board-center-column {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .board-wrapper {
+    max-width: min(94vw, 360px);
+    max-height: min(94vw, 360px);
+  }
+}
+
+/* =========================================================================
+   Player Count Dynamic Grid Layouts
+   Adapts for 2, 3, 4, 5, 6 players across screen sizes
+   ========================================================================= */
+
+/* 2 Players: 2 compact columns */
+.player-cards-container.players-count-2 {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+/* 3 Players: 3 compact columns */
+.player-cards-container.players-count-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+/* 4 Players: 4 compact columns on desktop */
+.player-cards-container.players-count-4 {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  width: 100%;
+}
+
+/* 5 & 6 Players: 3 columns x 2 rows */
+.player-cards-container.players-count-5,
+.player-cards-container.players-count-6 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  max-width: 880px;
+  margin: 0 auto;
+}
+
+/* Tablet Breakpoint (<= 860px) */
+@media (max-width: 860px) {
+  .player-cards-container.players-count-4 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 640px;
+    margin: 0 auto;
+  }
+}
+
+/* Mobile Breakpoint (<= 640px) */
+@media (max-width: 640px) {
+  .header-badges {
+    display: none; /* Keep header compact on mobile */
+  }
+
+  .player-cards-container.players-count-3,
+  .player-cards-container.players-count-4,
+  .player-cards-container.players-count-5,
+  .player-cards-container.players-count-6 {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    max-width: 100%;
+  }
+
+  .controls-center-bar {
+    width: 100%;
+  }
+
+  .dice-panel-card {
+    width: 100%;
+  }
+
+  .status-card {
+    flex-wrap: wrap;
+    gap: 6px;
+  }
+}
+
+/* Very Small Mobile (<= 380px) */
+@media (max-width: 380px) {
+  .game-header {
+    padding: 6px 10px;
+  }
+
+  .app-title {
+    font-size: 1.05rem;
+  }
+
+  .btn-icon {
+    width: 30px;
+    height: 30px;
+  }
+
+  .player-cards-container {
+    grid-template-columns: 1fr !important;
+  }
+}
